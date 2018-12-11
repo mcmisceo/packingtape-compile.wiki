@@ -19,7 +19,7 @@ Following Compile(s) (if the manifest *is* found and there is a new pack(s)):
  - Continues rest as usual just for new packs
     - Exceptions:
        - Any interceptions of the previous manifest are moved around (randomized till not intercepting previous, if intercepting current packset additions, will shift) themselves until they find a spot, in order to not disturb the previous packset's in-game content, if a spot is not found it will error, not update, and put a new entry in the datapack.json to rebuild if they wish to update that pack.
-       - lootmerge build is redone
+       - lootmerge build is redone (when applicable)
 
 In-Dev:
  - Scoreboards objective names are compiled to "name~~space~~:twelvewordso~~nly~~" (first 4 letters of the namespace are taken & name is cut off at 12 characters. Any conflicts are resolved with adding a number to the end of the namespace or name, at the cost of another character in the name)
