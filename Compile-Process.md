@@ -8,7 +8,7 @@ First Compile (checks for the manifest, if not found runs this):
     - score-ns: parses init function of each pack to find all the scoreboard objectives, then uses MetroHash**\*** to generate all the names for them. it takes these generated hashes & replaces throughout the packs, including objectives that are called between packs for interfaces. all scoreboard objectives not declared with the `$` will be avoided when hashing (if it's overlapped it will iterate till it does not intercept, just like any other interception
     - tag-ns: parses through all the packs and replaces `:` with `..` in tags (simple, ik, but figured it makes more sense and allows tags to be easily used to interface in-game)
     - lootmerge: parses through loot tables of all the packs and reads the LM interface keys to merge them (to be figured out system) 
- - build manifest (at `worldfolder/pc-manifest.json`)
+ - build manifest (at `worldfolder/pt-manifest.json`)
     - base: list all installed packs
     - mpm: list all custom items with their accompanying assigned numbers within their `pack`s
     - score-ns: list all scoreboard objectives with their accompanying hashes within their `pack`s
